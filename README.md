@@ -6,6 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-christianrvdv.netlify.app-0F172A?style=for-the-badge&logo=netlify&logoColor=38BDF8)](https://christianrvdv.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-christianrvdv-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/christianrvdv)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Christian_R._Vazquez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christianrvdv/)
 [![Telegram](https://img.shields.io/badge/Telegram-@christianrvdv-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/christianrvdv)
 [![X](https://img.shields.io/badge/X-@christianrvdv-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/christianrvdv)
 
@@ -123,8 +124,8 @@ Portable desktop records manager for Windows, built with Python and PyQt5. It pr
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=christianrvdv&hide_border=true&theme=github-compact&area=true" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=christianrvdv&hide_border=true&theme=minimal&area=true" alt="GitHub contribution activity graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=christianrvdv&hide_border=true&theme=github-compact&area=true" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=christianrvdv&hide_border=true&theme=minimal&area=true" alt="GitHub contribution activity graph" />
 </picture>
 
 </div>
@@ -135,6 +136,7 @@ Portable desktop records manager for Windows, built with Python and PyQt5. It pr
 
 - **Portfolio:** [christianrvdv.netlify.app](https://christianrvdv.netlify.app/)
 - **GitHub:** [github.com/christianrvdv](https://github.com/christianrvdv)
+- **LinkedIn:** [linkedin.com/in/christianrvdv](https://www.linkedin.com/in/christianrvdv/)
 - **Email:** [christianrvdv.1999@gmail.com](mailto:christianrvdv.1999@gmail.com)
 - **Telegram:** [@christianrvdv](https://t.me/christianrvdv)
 - **X:** [@christianrvdv](https://x.com/christianrvdv)
@@ -142,6 +144,7 @@ Portable desktop records manager for Windows, built with Python and PyQt5. It pr
 <div align="center">
 
 [![Visit Portfolio](https://img.shields.io/badge/Visit_Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8)](https://christianrvdv.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christianrvdv/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christianrvdv.1999@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/christianrvdv)
 
